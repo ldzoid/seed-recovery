@@ -1,0 +1,12 @@
+# Example Ethereum address template
+# Replace this with your actual Ethereum address
+# IMPORTANT: This file is ignored by git - your real address will NOT be committed
+
+# Example format:
+0x742d35Cc6634C0532925a3b844Bc9e7595f0bEb
+
+# Instructions:
+# 1. Delete the example above
+# 2. Paste your Ethereum address here (the one you know was generated from your seed)
+# 3. Save this file as address.txt (remove the .example extension)
+# 4. Make sure address.txt is listed in .gitignore (it is by default)

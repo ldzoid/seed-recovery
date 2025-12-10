@@ -1,0 +1,12 @@
+# BIP39 Seed Recovery Tool - Dependencies
+
+# BIP39 mnemonic phrase generation and validation
+mnemonic>=0.20
+
+# Ethereum account management and address derivation
+eth-account>=0.8.0
+
+# Additional dependencies (automatically installed with above packages)
+# - eth-keys: Ethereum key operations
+# - eth-utils: Ethereum utility functions
+# - hexbytes: Byte string formatting

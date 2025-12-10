@@ -1,0 +1,12 @@
+# Example seed phrase template
+# Replace this with your actual seed phrase (one word per line or space-separated)
+# IMPORTANT: This file is ignored by git - your real seed will NOT be committed
+
+# 12-word example (DO NOT use this seed - it's public!):
+abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon about
+
+# Instructions:
+# 1. Delete the example above
+# 2. Paste your seed phrase here (the one with the wrong word)
+# 3. Save this file as seed.txt (remove the .example extension)
+# 4. Make sure seed.txt is listed in .gitignore (it is by default)
